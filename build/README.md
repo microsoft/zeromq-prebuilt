@@ -1,6 +1,6 @@
 ## Build dependencies
 
-The pipeline installs pnpm and npm dependencies from the `vscode` Azure Artifacts feed in the Monaco project. The build identity needs read access to that feed.
+The pipeline installs `pnpm@latest-8` and the locked npm dependencies from the `vscode` Azure Artifacts feed in the Monaco project. **Feed Reader** is sufficient if the feed already contains the pnpm version selected by `latest-8` and every required dependency version. To let the build save missing versions from an upstream source, the build identity needs the [Feed and Upstream Reader (Collaborator) role](https://learn.microsoft.com/en-us/azure/devops/artifacts/feeds/feed-permissions?view=azure-devops#feed-roles-and-permissions).
 
 ## Publishing
 
