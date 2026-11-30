@@ -1,3 +1,7 @@
+## Build dependencies
+
+The pipeline installs `pnpm@latest-8` and the locked npm dependencies from the `vscode` Azure Artifacts feed in the Monaco project. **Feed Reader** is sufficient if the feed already contains the pnpm version selected by `latest-8` and every required dependency version. To let the build save missing versions from an upstream source, the build identity needs the [Feed and Upstream Reader (Collaborator) role](https://learn.microsoft.com/en-us/azure/devops/artifacts/feeds/feed-permissions?view=azure-devops#feed-roles-and-permissions).
+
 ## Publishing
 
 Create a tag locally and push it to the remote. The build pipeline will automatically publish the artifacts to the Github release.
